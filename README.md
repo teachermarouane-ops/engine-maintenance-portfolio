@@ -1,11 +1,11 @@
-# 🔧 Smart Engine Maintenance System
+#  Smart Engine Maintenance System
 
 ## 📋 Project Overview
 A data-driven system to predict and schedule engine maintenance for a fleet of 44 industrial engines, helping operations teams prevent breakdowns before they happen.
 
 ---
 
-## 🚨 The Problem
+##  The Problem
 Industrial engines require regular maintenance, but without a data-driven approach, maintenance teams either:
 - React too late (engine breakdown = costly repairs)
 - Over-maintain (wasting time and spare parts)
@@ -14,14 +14,14 @@ This project builds a smart system that classifies each engine's maintenance sta
 
 ---
 
-## 📊 The Data
+## The Data
 - **44 engines** across multiple categories
 - **Key features:** Hours Used, Days Since Maintenance, Current Hours, Maintenance Type
 - **Target:** Engine Status → OK / Soon / Maintenance Due
 
 ---
 
-## 🛠️ Approach
+##  Approach
 
 ### Step 1 — SQL & Data Preparation
 - Built a SQLite database with 4 tables
@@ -40,7 +40,7 @@ This project builds a smart system that classifies each engine's maintenance sta
 
 ---
 
-## 📈 Results
+##  Results
 | Metric | Value |
 |--------|-------|
 | Total Engines | 44 |
@@ -50,4 +50,4 @@ This project builds a smart system that classifies each engine's maintenance sta
 
 ---
 
-## 🗂️ Repository Structure
+##  Repository Structure
