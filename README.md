@@ -1,6 +1,6 @@
 #  Smart Engine Maintenance System
 
-## 📋 Project Overview
+##  Project Overview
 A data-driven system to predict and schedule engine maintenance for a fleet of 44 industrial engines, helping operations teams prevent breakdowns before they happen.
 
 ---
